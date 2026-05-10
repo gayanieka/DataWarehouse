@@ -1,0 +1,22 @@
+<AnalysisServicesUserConfiguration xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0">
+  <Configurations>
+    <Configuration>
+      <Name>Development</Name>
+      <Options>
+        <UserIDs>
+          <ConfigurationSetting>
+            <Id>DS_MallSales_DW</Id>
+            <Name>DS_MallSales_DW</Name>
+            <Value xsi:type="xsd:string">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAlORizfh1B0qEOtbdrPpa8wAAAAAgAAAARABTAF8ATQBhAGwAbABTAGEAbABlAHMAXwBEAFcAAAAQZgAAAAEAACAAAABP9hzOVGZFTmV8ueCRADRbpkZZnaLRZeWFmS5TCqDmAgAAAAAOgAAAAAIAACAAAADCJB4ft665loqIENCaOa6RqEtGdU4ju+qloxMKAiB7/BAAAAAvY0cqg7+tsEW4zkTPq0+RQAAAABeFYy36gNAP+abB68zrEUOxd0vZRb/N9Mm+RxSFt2EnWqghjQ2hIvWHShpKbHUCP3S6NNXHtazDWZCmJUUowIk=</Value>
+          </ConfigurationSetting>
+        </UserIDs>
+        <TargetServer>LAPTOP-DCLU5H0G\SQLSERVER</TargetServer>
+        <TargetDatabase>MallSales_SSAS</TargetDatabase>
+        <StartObject>
+          <ObjectId></ObjectId>
+          <ObjectType>Current</ObjectType>
+        </StartObject>
+      </Options>
+    </Configuration>
+  </Configurations>
+</AnalysisServicesUserConfiguration>

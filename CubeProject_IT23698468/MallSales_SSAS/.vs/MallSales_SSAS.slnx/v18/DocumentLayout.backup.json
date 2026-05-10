@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER\\Desktop\\DWBI_Assignment_2_IT23698468\\CubeProject_IT23698468\\MallSales_SSAS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9DE20AE1-582A-0A8E-B679-C2ACCCB61833}|MallSales_SSAS\\MallSales_SSAS.dwproj|C:\\Users\\USER\\Desktop\\DWBI_Assignment_2_IT23698468\\CubeProject_IT23698468\\MallSales_SSAS\\MallSales_SSAS\\DSV_MallSales_DW.dsv||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{9DE20AE1-582A-0A8E-B679-C2ACCCB61833}|MallSales_SSAS\\MallSales_SSAS.dwproj|solutionrelative:MallSales_SSAS\\DSV_MallSales_DW.dsv||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DE20AE1-582A-0A8E-B679-C2ACCCB61833}|MallSales_SSAS\\MallSales_SSAS.dwproj|C:\\Users\\USER\\Desktop\\DWBI_Assignment_2_IT23698468\\CubeProject_IT23698468\\MallSales_SSAS\\MallSales_SSAS\\Dim Customer.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{9DE20AE1-582A-0A8E-B679-C2ACCCB61833}|MallSales_SSAS\\MallSales_SSAS.dwproj|solutionrelative:MallSales_SSAS\\Dim Customer.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DE20AE1-582A-0A8E-B679-C2ACCCB61833}|MallSales_SSAS\\MallSales_SSAS.dwproj|C:\\Users\\USER\\Desktop\\DWBI_Assignment_2_IT23698468\\CubeProject_IT23698468\\MallSales_SSAS\\MallSales_SSAS\\Cube_MallSales.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{9DE20AE1-582A-0A8E-B679-C2ACCCB61833}|MallSales_SSAS\\MallSales_SSAS.dwproj|solutionrelative:MallSales_SSAS\\Cube_MallSales.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DE20AE1-582A-0A8E-B679-C2ACCCB61833}|MallSales_SSAS\\MallSales_SSAS.dwproj|C:\\Users\\USER\\Desktop\\DWBI_Assignment_2_IT23698468\\CubeProject_IT23698468\\MallSales_SSAS\\MallSales_SSAS\\Dim Date.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{9DE20AE1-582A-0A8E-B679-C2ACCCB61833}|MallSales_SSAS\\MallSales_SSAS.dwproj|solutionrelative:MallSales_SSAS\\Dim Date.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Dim Customer.dim [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\DWBI_Assignment_2_IT23698468\\CubeProject_IT23698468\\MallSales_SSAS\\MallSales_SSAS\\Dim Customer.dim",
+              "RelativeDocumentMoniker": "MallSales_SSAS\\Dim Customer.dim",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\DWBI_Assignment_2_IT23698468\\CubeProject_IT23698468\\MallSales_SSAS\\MallSales_SSAS\\Dim Customer.dim [Design]",
+              "RelativeToolTip": "MallSales_SSAS\\Dim Customer.dim [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-20T16:04:39.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DSV_MallSales_DW.dsv [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\DWBI_Assignment_2_IT23698468\\CubeProject_IT23698468\\MallSales_SSAS\\MallSales_SSAS\\DSV_MallSales_DW.dsv",
+              "RelativeDocumentMoniker": "MallSales_SSAS\\DSV_MallSales_DW.dsv",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\DWBI_Assignment_2_IT23698468\\CubeProject_IT23698468\\MallSales_SSAS\\MallSales_SSAS\\DSV_MallSales_DW.dsv [Design]",
+              "RelativeToolTip": "MallSales_SSAS\\DSV_MallSales_DW.dsv [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-02T14:49:05.53Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Dim Date.dim [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\DWBI_Assignment_2_IT23698468\\CubeProject_IT23698468\\MallSales_SSAS\\MallSales_SSAS\\Dim Date.dim",
+              "RelativeDocumentMoniker": "MallSales_SSAS\\Dim Date.dim",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\DWBI_Assignment_2_IT23698468\\CubeProject_IT23698468\\MallSales_SSAS\\MallSales_SSAS\\Dim Date.dim [Design]",
+              "RelativeToolTip": "MallSales_SSAS\\Dim Date.dim [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-30T13:43:21.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Cube_MallSales.cube [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\DWBI_Assignment_2_IT23698468\\CubeProject_IT23698468\\MallSales_SSAS\\MallSales_SSAS\\Cube_MallSales.cube",
+              "RelativeDocumentMoniker": "MallSales_SSAS\\Cube_MallSales.cube",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\DWBI_Assignment_2_IT23698468\\CubeProject_IT23698468\\MallSales_SSAS\\MallSales_SSAS\\Cube_MallSales.cube [Design]",
+              "RelativeToolTip": "MallSales_SSAS\\Cube_MallSales.cube [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-30T13:43:13.676Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
